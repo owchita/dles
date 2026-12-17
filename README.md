@@ -18,12 +18,12 @@
 * Scrandle: https://scrandle.com/
 
 ## Trivia
-* Angle: https://angle.wtf/
-* Bandle: https://bandle.app/
 * Catfishing: https://catfishing.net/
 * Daily Orbs: https://dailyorbs.com/
 * Krillion: https://krillion.io/
 * More/Less: https://lessgames.com/moreless/
 
 ## Miscellaneous
+* Angle: https://angle.wtf/
+* Bandle: https://bandle.app/
 * Kinda Hard Golf: https://kindahardgolf.com/
