@@ -1,7 +1,7 @@
 # The DLEs
 
 ## Words
-* Fridgle: https://fridgle.net
+* Fridgle: https://fridgle.net/
 * Raddle: https://raddle.quest/
 * Strands: https://www.nytimes.com/games/strands/
 * Word Grid: https://wordgrid.clevergoat.com/
@@ -18,7 +18,12 @@
 * Scrandle: https://scrandle.com/
 
 ## Trivia
+* Angle: https://angle.wtf/
 * Bandle: https://bandle.app/
 * Catfishing: https://catfishing.net/
+* Daily Orbs: https://dailyorbs.com/
 * Krillion: https://krillion.io/
-* More/Less: https://lessgames.com/moreless
+* More/Less: https://lessgames.com/moreless/
+
+## Miscellaneous
+* Kinda Hard Golf: https://kindahardgolf.com/
