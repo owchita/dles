@@ -23,6 +23,7 @@
 * Krillion: https://krillion.io/
 * Minellion: https://minellion.io/
 * More/Less: https://lessgames.com/moreless/
+* Wonderhop: https://wonderhop.io/
 
 ## Miscellaneous
 * Angle: https://angle.wtf/
