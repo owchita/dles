@@ -21,6 +21,7 @@
 * Catfishing: https://catfishing.net/
 * Daily Orbs: https://dailyorbs.com/
 * Krillion: https://krillion.io/
+* Minellion: https://minellion.io/
 * More/Less: https://lessgames.com/moreless/
 
 ## Miscellaneous
