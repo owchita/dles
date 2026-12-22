@@ -8,9 +8,7 @@
 
 ## Geography and History
 * Globle: https://globle-game.com/
-* OpenGuessr: https://openguessr.com/
 * TimeGuessr: https://timeguessr.com/
-* Worldle: https://worldle.teuteuf.fr/
 
 ## Food
 * FoodGuessr: https://www.foodguessr.com/
