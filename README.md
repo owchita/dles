@@ -3,7 +3,6 @@
 ## Words
 * Fridgle: https://fridgle.net/
 * Raddle: https://raddle.quest/
-* Strands: https://www.nytimes.com/games/strands/
 * Word Grid: https://wordgrid.clevergoat.com/
 * Wordle: https://www.nytimes.com/games/wordle/index.html/
 
